@@ -80,3 +80,7 @@ PATH="$(go env GOPATH)/bin:$PATH" ./scripts/generate.sh
 ```
 
 See [the live verification note](docs/stage_1.md).
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0-only)](LICENSE).
